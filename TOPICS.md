@@ -29,7 +29,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### High Court writs (/high-court-writ-sarfaesi)
 
 ### Lenders and ARCs (/lender-arc-enforcement-advisory)
-- Compliance checklist for a SARFAESI sale under Rules 8 and 9 | sarfaesi sale compliance | secured-creditor-auction-rules-8-9-checklist | /lender-arc-enforcement-advisory
 - IBC moratorium and SARFAESI enforcement | ibc moratorium sarfaesi | secured-creditor-ibc-moratorium | /lender-arc-enforcement-advisory
 - Do NBFCs and housing finance companies qualify as secured creditors | nbfc sarfaesi secured creditor | secured-creditor-nbfc-housing-finance | /lender-arc-enforcement-advisory
 - The authorised officer: who acts under SARFAESI and what to record | authorised officer sarfaesi | secured-creditor-authorised-officer | /lender-arc-enforcement-advisory
@@ -94,3 +93,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2026-12-14: When the High Court hears a writ against SARFAESI action | writ petition sarfaesi high court | writ-when-high-court-hears | /high-court-writ-sarfaesi
 - 2026-12-15: Writ petition or Section 17 application: choosing the forum | writ vs section 17 | writ-vs-section-17-choosing-forum | /high-court-writ-sarfaesi
 - 2026-12-16: - Pre-notice checklist for banks before a Section 13(2) notice | sarfaesi checklist for banks | npa-pre-notice-checklist-bank | /lender-arc-enforcement-advisory
+- 2026-12-17: Compliance checklist for a SARFAESI sale under Rules 8 and 9 | sarfaesi sale compliance | secured-creditor-auction-rules-8-9-checklist | /lender-arc-enforcement-advisory
