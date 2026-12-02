@@ -29,7 +29,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### High Court writs (/high-court-writ-sarfaesi)
 
 ### Lenders and ARCs (/lender-arc-enforcement-advisory)
-- Do NBFCs and housing finance companies qualify as secured creditors | nbfc sarfaesi secured creditor | secured-creditor-nbfc-housing-finance | /lender-arc-enforcement-advisory
 - The authorised officer: who acts under SARFAESI and what to record | authorised officer sarfaesi | secured-creditor-authorised-officer | /lender-arc-enforcement-advisory
 - Loan assigned to an ARC: what changes for the borrower | loan assigned to arc | asset-reconstruction-assignment-borrower | /lender-arc-enforcement-advisory
 - Documents a bank should keep ready for a Section 17 reply | bank documents section 17 | secured-creditor-documents-section-17-reply | /lender-arc-enforcement-advisory
@@ -94,3 +93,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2026-12-16: - Pre-notice checklist for banks before a Section 13(2) notice | sarfaesi checklist for banks | npa-pre-notice-checklist-bank | /lender-arc-enforcement-advisory
 - 2026-12-17: Compliance checklist for a SARFAESI sale under Rules 8 and 9 | sarfaesi sale compliance | secured-creditor-auction-rules-8-9-checklist | /lender-arc-enforcement-advisory
 - 2026-12-18: IBC moratorium and SARFAESI enforcement | ibc moratorium sarfaesi | secured-creditor-ibc-moratorium | /lender-arc-enforcement-advisory
+- 2026-12-19: Do NBFCs and housing finance companies qualify as secured creditors | nbfc sarfaesi secured creditor | secured-creditor-nbfc-housing-finance | /lender-arc-enforcement-advisory
