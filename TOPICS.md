@@ -13,34 +13,53 @@ How to use this file (see CLAUDE.md for the full rules):
 ## Backlog
 
 ### Notices (practice page: /section-13-2-notice-reply)
+- SARFAESI notice sent to an old address: does it count | sarfaesi notice wrong address | section-13-2-notice-service-address | /section-13-2-notice-reply
+- Amount claimed in a 13(2) notice looks wrong: how to raise it | wrong amount in sarfaesi notice | section-13-2-notice-wrong-amount | /section-13-2-notice-reply
 
 ### Section 17 applications (/section-17-drt-application)
+- Which DRT hears a Section 17 application | which drt has jurisdiction sarfaesi | section-17-which-drt-jurisdiction | /section-17-drt-application
+- Section 13(4) measures: which steps can be taken to the DRT | measures under section 13(4) challenge | section-17-which-measures-challengeable | /section-17-drt-application
 
 ### Section 18 appeals (/section-18-drat-appeal)
+- Who can appeal to the DRAT against a DRT order | who can file drat appeal | section-18-who-can-appeal | /section-18-drat-appeal
+- Section 17 application or Section 18 appeal: how they differ | section 17 vs section 18 sarfaesi | section-18-vs-section-17-difference | /section-18-drat-appeal
 
 ### Possession (/section-14-possession-order)
+- Belongings inside a property taken into possession | movables inside property bank possession | section-14-possession-household-belongings | /section-14-possession-order
+- Possession notice published in newspapers: what it means | possession notice in newspaper | section-14-possession-newspaper-publication | /section-14-possession-order
 
 ### Auctions (/sarfaesi-auction-disputes)
+- Bidder's rights when a bank auction sale is challenged | auction purchaser rights sale challenged | auction-purchaser-sale-under-challenge | /sarfaesi-auction-disputes
+- Getting possession after buying at a bank auction | possession after bank auction purchase | auction-purchaser-getting-possession | /sarfaesi-auction-disputes
 
 ### Settlement and redemption (/one-time-settlement-redemption)
+- Part payment after a SARFAESI notice: does it stop action | part payment after sarfaesi notice | settlement-part-payment-effect | /one-time-settlement-redemption
+- Missed instalment under a one-time settlement: what follows | one time settlement default | settlement-default-consequences | /one-time-settlement-redemption
 
 ### Guarantors and mortgagors (/guarantors-sarfaesi-enforcement)
+- Can a bank act against a guarantor before the borrower | bank action against guarantor first | guarantor-action-before-borrower | /guarantors-sarfaesi-enforcement
+- Legal heirs of a deceased guarantor or borrower | legal heirs loan sarfaesi | guarantor-borrower-legal-heirs | /guarantors-sarfaesi-enforcement
 
 ### High Court writs (/high-court-writ-sarfaesi)
+- Alternative remedy rule in SARFAESI writ petitions | alternative remedy sarfaesi writ | writ-alternative-remedy-rule | /high-court-writ-sarfaesi
+- Papers to place before the High Court in a SARFAESI writ | sarfaesi writ documents | writ-petition-documents-disclosure | /high-court-writ-sarfaesi
 
 ### Lenders and ARCs (/lender-arc-enforcement-advisory)
-- Loan assigned to an ARC: what changes for the borrower | loan assigned to arc | asset-reconstruction-assignment-borrower | /lender-arc-enforcement-advisory
 - Documents a bank should keep ready for a Section 17 reply | bank documents section 17 | secured-creditor-documents-section-17-reply | /lender-arc-enforcement-advisory
+- Replying to a borrower's objection under Section 13(3A) | bank reply to section 13(3a) objection | secured-creditor-reply-to-objection | /lender-arc-enforcement-advisory
+- Serving SARFAESI notices: records a lender should keep | proof of service sarfaesi notice | secured-creditor-proof-of-service | /lender-arc-enforcement-advisory
 
 ### SARFAESI and the RDB Act (/sarfaesi-and-rdb-act-recovery-routes)
 - Recovery certificate under the RDB Act: what happens next | rdb act recovery certificate | rdb-act-recovery-certificate | /sarfaesi-and-rdb-act-recovery-routes
 - Can a bank run SARFAESI and an RDB Act case together | sarfaesi and rdb act together | rdb-act-parallel-proceedings-transcore | /sarfaesi-and-rdb-act-recovery-routes
+- Original application before the DRT: how a borrower responds | reply to oa in drt | rdb-act-original-application-defence | /sarfaesi-and-rdb-act-recovery-routes
 
 ### Tenants and occupants (/tenants-occupants-sarfaesi-possession)
 - Rights of a tenant in a bank-auctioned property | tenant bank auction property rights | tenants-rights-property-sold-by-bank | /tenants-occupants-sarfaesi-possession
 - Family members and co-owners during a SARFAESI possession | co-owner sarfaesi possession | tenants-family-co-owners-possession | /tenants-occupants-sarfaesi-possession
 - Tenant's checklist when a possession notice arrives | tenant possession notice sarfaesi | tenants-possession-notice-checklist | /tenants-occupants-sarfaesi-possession
 - Commercial tenants and lease papers in a SARFAESI possession | commercial tenant sarfaesi | tenants-commercial-lease-papers | /tenants-occupants-sarfaesi-possession
+- Unregistered or oral lease and SARFAESI possession | unregistered lease sarfaesi | tenants-unregistered-oral-lease | /tenants-occupants-sarfaesi-possession
 
 ### Basics (link to the closest practice page)
 - SARFAESI Act in plain English: the steps from default to sale | sarfaesi act explained | section-13-2-notice-steps-default-to-sale | /section-13-2-notice-reply
@@ -94,3 +113,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2026-12-18: IBC moratorium and SARFAESI enforcement | ibc moratorium sarfaesi | secured-creditor-ibc-moratorium | /lender-arc-enforcement-advisory
 - 2026-12-19: Do NBFCs and housing finance companies qualify as secured creditors | nbfc sarfaesi secured creditor | secured-creditor-nbfc-housing-finance | /lender-arc-enforcement-advisory
 - 2026-12-20: The authorised officer: who acts under SARFAESI and what to record | authorised officer sarfaesi | secured-creditor-authorised-officer | /lender-arc-enforcement-advisory
+- 2026-12-21: Loan assigned to an ARC: what changes for the borrower | loan assigned to arc | asset-reconstruction-assignment-borrower | /lender-arc-enforcement-advisory
