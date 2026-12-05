@@ -13,7 +13,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ## Backlog
 
 ### Notices (practice page: /section-13-2-notice-reply)
-- SARFAESI notice sent to an old address: does it count | sarfaesi notice wrong address | section-13-2-notice-service-address | /section-13-2-notice-reply
 - Amount claimed in a 13(2) notice looks wrong: how to raise it | wrong amount in sarfaesi notice | section-13-2-notice-wrong-amount | /section-13-2-notice-reply
 
 ### Section 17 applications (/section-17-drt-application)
@@ -114,3 +113,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2026-12-19: Do NBFCs and housing finance companies qualify as secured creditors | nbfc sarfaesi secured creditor | secured-creditor-nbfc-housing-finance | /lender-arc-enforcement-advisory
 - 2026-12-20: The authorised officer: who acts under SARFAESI and what to record | authorised officer sarfaesi | secured-creditor-authorised-officer | /lender-arc-enforcement-advisory
 - 2026-12-21: Loan assigned to an ARC: what changes for the borrower | loan assigned to arc | asset-reconstruction-assignment-borrower | /lender-arc-enforcement-advisory
+- 2026-12-22: SARFAESI notice sent to an old address: does it count | sarfaesi notice wrong address | section-13-2-notice-service-address | /section-13-2-notice-reply
