@@ -15,7 +15,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### Notices (practice page: /section-13-2-notice-reply)
 
 ### Section 17 applications (/section-17-drt-application)
-- Section 13(4) measures: which steps can be taken to the DRT | measures under section 13(4) challenge | section-17-which-measures-challengeable | /section-17-drt-application
 
 ### Section 18 appeals (/section-18-drat-appeal)
 - Who can appeal to the DRAT against a DRT order | who can file drat appeal | section-18-who-can-appeal | /section-18-drat-appeal
@@ -114,3 +113,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2026-12-22: SARFAESI notice sent to an old address: does it count | sarfaesi notice wrong address | section-13-2-notice-service-address | /section-13-2-notice-reply
 - 2026-12-23: Amount claimed in a 13(2) notice looks wrong: how to raise it | wrong amount in sarfaesi notice | section-13-2-notice-wrong-amount | /section-13-2-notice-reply
 - 2026-12-24: Which DRT hears a Section 17 application | which drt has jurisdiction sarfaesi | section-17-which-drt-jurisdiction | /section-17-drt-application
+- 2026-12-25: Section 13(4) measures: which steps can be taken to the DRT | measures under section 13(4) challenge | section-17-which-measures-challengeable | /section-17-drt-application
