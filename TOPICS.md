@@ -19,7 +19,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### Section 18 appeals (/section-18-drat-appeal)
 
 ### Possession (/section-14-possession-order)
-- Belongings inside a property taken into possession | movables inside property bank possession | section-14-possession-household-belongings | /section-14-possession-order
 - Possession notice published in newspapers: what it means | possession notice in newspaper | section-14-possession-newspaper-publication | /section-14-possession-order
 
 ### Auctions (/sarfaesi-auction-disputes)
@@ -114,3 +113,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2026-12-25: Section 13(4) measures: which steps can be taken to the DRT | measures under section 13(4) challenge | section-17-which-measures-challengeable | /section-17-drt-application
 - 2026-12-26: Who can appeal to the DRAT against a DRT order | who can file drat appeal | section-18-who-can-appeal | /section-18-drat-appeal
 - 2026-12-27: Section 17 application or Section 18 appeal: how they differ | section 17 vs section 18 sarfaesi | section-18-vs-section-17-difference | /section-18-drat-appeal
+- 2026-12-28: Belongings inside a property taken into possession | movables inside property bank possession | section-14-possession-household-belongings | /section-14-possession-order
