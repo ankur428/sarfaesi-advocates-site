@@ -21,7 +21,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### Possession (/section-14-possession-order)
 
 ### Auctions (/sarfaesi-auction-disputes)
-- Getting possession after buying at a bank auction | possession after bank auction purchase | auction-purchaser-getting-possession | /sarfaesi-auction-disputes
 
 ### Settlement and redemption (/one-time-settlement-redemption)
 - Part payment after a SARFAESI notice: does it stop action | part payment after sarfaesi notice | settlement-part-payment-effect | /one-time-settlement-redemption
@@ -114,3 +113,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2026-12-28: Belongings inside a property taken into possession | movables inside property bank possession | section-14-possession-household-belongings | /section-14-possession-order
 - 2026-12-29: Possession notice published in newspapers: what it means | possession notice in newspaper | section-14-possession-newspaper-publication | /section-14-possession-order
 - 2026-12-30: Bidder's rights when a bank auction sale is challenged | auction purchaser rights sale challenged | auction-purchaser-sale-under-challenge | /sarfaesi-auction-disputes
+- 2026-12-31: Getting possession after buying at a bank auction | possession after bank auction purchase | auction-purchaser-getting-possession | /sarfaesi-auction-disputes
