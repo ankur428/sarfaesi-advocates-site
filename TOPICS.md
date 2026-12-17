@@ -25,7 +25,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### Settlement and redemption (/one-time-settlement-redemption)
 
 ### Guarantors and mortgagors (/guarantors-sarfaesi-enforcement)
-- Can a bank act against a guarantor before the borrower | bank action against guarantor first | guarantor-action-before-borrower | /guarantors-sarfaesi-enforcement
 - Legal heirs of a deceased guarantor or borrower | legal heirs loan sarfaesi | guarantor-borrower-legal-heirs | /guarantors-sarfaesi-enforcement
 
 ### High Court writs (/high-court-writ-sarfaesi)
@@ -114,3 +113,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2026-12-31: Getting possession after buying at a bank auction | possession after bank auction purchase | auction-purchaser-getting-possession | /sarfaesi-auction-disputes
 - 2027-01-01: Part payment after a SARFAESI notice: does it stop action | part payment after sarfaesi notice | settlement-part-payment-effect | /one-time-settlement-redemption
 - 2027-01-02: Missed instalment under a one-time settlement: what follows | one time settlement default | settlement-default-consequences | /one-time-settlement-redemption
+- 2027-01-03: Can a bank act against a guarantor before the borrower | bank action against guarantor first | guarantor-action-before-borrower | /guarantors-sarfaesi-enforcement
