@@ -27,7 +27,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### Guarantors and mortgagors (/guarantors-sarfaesi-enforcement)
 
 ### High Court writs (/high-court-writ-sarfaesi)
-- Papers to place before the High Court in a SARFAESI writ | sarfaesi writ documents | writ-petition-documents-disclosure | /high-court-writ-sarfaesi
 
 ### Lenders and ARCs (/lender-arc-enforcement-advisory)
 - Documents a bank should keep ready for a Section 17 reply | bank documents section 17 | secured-creditor-documents-section-17-reply | /lender-arc-enforcement-advisory
@@ -114,3 +113,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2027-01-03: Can a bank act against a guarantor before the borrower | bank action against guarantor first | guarantor-action-before-borrower | /guarantors-sarfaesi-enforcement
 - 2027-01-04: Legal heirs of a deceased guarantor or borrower | legal heirs loan sarfaesi | guarantor-borrower-legal-heirs | /guarantors-sarfaesi-enforcement
 - 2027-01-05: Alternative remedy rule in SARFAESI writ petitions | alternative remedy sarfaesi writ | writ-alternative-remedy-rule | /high-court-writ-sarfaesi
+- 2027-01-06: Papers to place before the High Court in a SARFAESI writ | sarfaesi writ documents | writ-petition-documents-disclosure | /high-court-writ-sarfaesi
