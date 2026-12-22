@@ -72,3 +72,8 @@ input,textarea{display:block;width:100%;margin-top:5px;padding:10px;border:1px s
 .related-box h2{font-size:20px;margin-bottom:.2em}
 .ticks a{text-decoration:none;color:inherit}
 .ticks a:hover{text-decoration:underline}
+.wa-float{position:fixed;right:18px;bottom:20px;z-index:9;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.wa-float svg{width:30px;height:30px}
+.wa-float:hover{background:#1ebe5a}
+.wa-float:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+@media print{.wa-float{display:none}}
