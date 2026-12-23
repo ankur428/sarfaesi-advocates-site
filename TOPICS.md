@@ -29,7 +29,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### High Court writs (/high-court-writ-sarfaesi)
 
 ### Lenders and ARCs (/lender-arc-enforcement-advisory)
-- Serving SARFAESI notices: records a lender should keep | proof of service sarfaesi notice | secured-creditor-proof-of-service | /lender-arc-enforcement-advisory
 
 ### SARFAESI and the RDB Act (/sarfaesi-and-rdb-act-recovery-routes)
 - Recovery certificate under the RDB Act: what happens next | rdb act recovery certificate | rdb-act-recovery-certificate | /sarfaesi-and-rdb-act-recovery-routes
@@ -114,3 +113,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2027-01-06: Papers to place before the High Court in a SARFAESI writ | sarfaesi writ documents | writ-petition-documents-disclosure | /high-court-writ-sarfaesi
 - 2027-01-07: Documents a bank should keep ready for a Section 17 reply | bank documents section 17 | secured-creditor-documents-section-17-reply | /lender-arc-enforcement-advisory
 - 2027-01-08: Replying to a borrower's objection under Section 13(3A) | bank reply to section 13(3a) objection | secured-creditor-reply-to-objection | /lender-arc-enforcement-advisory
+- 2027-01-09: Serving SARFAESI notices: records a lender should keep | proof of service sarfaesi notice | secured-creditor-proof-of-service | /lender-arc-enforcement-advisory
