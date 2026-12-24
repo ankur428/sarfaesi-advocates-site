@@ -13,27 +13,46 @@ How to use this file (see CLAUDE.md for the full rules):
 ## Backlog
 
 ### Notices (practice page: /section-13-2-notice-reply)
+- Replying to a Section 13(2) notice sent to a company | sarfaesi notice to company | section-13-2-notice-company-reply | /section-13-2-notice-reply
+- Can a bank withdraw and reissue a Section 13(2) notice | reissue sarfaesi notice | section-13-2-notice-withdrawn-reissued | /section-13-2-notice-reply
+- How the sixty days in a SARFAESI notice are counted | sarfaesi 60 days notice period | section-13-2-notice-sixty-days-counting | /section-13-2-notice-reply
 
 ### Section 17 applications (/section-17-drt-application)
+- What happens at the first hearing of a Section 17 application | section 17 first hearing drt | section-17-first-hearing | /section-17-drt-application
+- Restoration of possession by the DRT under Section 17 | restore possession drt | section-17-restoration-of-possession | /section-17-drt-application
 
 ### Section 18 appeals (/section-18-drat-appeal)
+- What the DRAT can decide in a Section 18 appeal | drat appeal powers | section-18-drat-powers | /section-18-drat-appeal
+- Interim stay in a DRAT appeal under Section 18 | drat appeal stay | section-18-interim-stay | /section-18-drat-appeal
 
 ### Possession (/section-14-possession-order)
+- Advocate commissioner in a Section 14 possession | advocate commissioner sarfaesi possession | section-14-advocate-commissioner | /section-14-possession-order
+- How long the magistrate takes to decide a Section 14 application | section 14 order time limit | section-14-order-time-limit | /section-14-possession-order
 
 ### Auctions (/sarfaesi-auction-disputes)
+- Taking a loan to buy a bank auction property | loan to buy bank auction property | auction-purchase-financing | /sarfaesi-auction-disputes
+- Inspecting a property before a bank auction | bank auction property inspection | auction-property-inspection | /sarfaesi-auction-disputes
+- Paying the balance sale price after a SARFAESI auction | auction balance payment time | auction-balance-payment-deadline | /sarfaesi-auction-disputes
 
 ### Settlement and redemption (/one-time-settlement-redemption)
+- Asking for a one-time settlement after the auction notice | ots after auction notice | settlement-after-auction-notice | /one-time-settlement-redemption
+- Interest waiver in a bank settlement: what to ask for | interest waiver ots | settlement-interest-waiver | /one-time-settlement-redemption
 
 ### Guarantors and mortgagors (/guarantors-sarfaesi-enforcement)
+- A guarantor's rights after paying the bank | guarantor rights after payment | guarantor-subrogation-after-payment | /guarantors-sarfaesi-enforcement
+- Can a guarantor ask for the loan account statement | guarantor loan account statement | guarantor-access-loan-documents | /guarantors-sarfaesi-enforcement
 
 ### High Court writs (/high-court-writ-sarfaesi)
+- Interim orders in a SARFAESI writ petition | sarfaesi writ stay | writ-interim-orders | /high-court-writ-sarfaesi
 
 ### Lenders and ARCs (/lender-arc-enforcement-advisory)
+- A lender's steps in a Section 14 application | bank section 14 application steps | secured-creditor-section-14-steps | /lender-arc-enforcement-advisory
+- Valuation before a SARFAESI sale: what a lender must do | bank valuation sarfaesi auction | secured-creditor-valuation-duties | /lender-arc-enforcement-advisory
 
 ### SARFAESI and the RDB Act (/sarfaesi-and-rdb-act-recovery-routes)
-- Recovery certificate under the RDB Act: what happens next | rdb act recovery certificate | rdb-act-recovery-certificate | /sarfaesi-and-rdb-act-recovery-routes
 - Can a bank run SARFAESI and an RDB Act case together | sarfaesi and rdb act together | rdb-act-parallel-proceedings-transcore | /sarfaesi-and-rdb-act-recovery-routes
 - Original application before the DRT: how a borrower responds | reply to oa in drt | rdb-act-original-application-defence | /sarfaesi-and-rdb-act-recovery-routes
+- Counter-claim and set-off before the DRT | counter claim drt | rdb-act-counter-claim-set-off | /sarfaesi-and-rdb-act-recovery-routes
 
 ### Tenants and occupants (/tenants-occupants-sarfaesi-possession)
 - Rights of a tenant in a bank-auctioned property | tenant bank auction property rights | tenants-rights-property-sold-by-bank | /tenants-occupants-sarfaesi-possession
@@ -114,3 +133,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2027-01-07: Documents a bank should keep ready for a Section 17 reply | bank documents section 17 | secured-creditor-documents-section-17-reply | /lender-arc-enforcement-advisory
 - 2027-01-08: Replying to a borrower's objection under Section 13(3A) | bank reply to section 13(3a) objection | secured-creditor-reply-to-objection | /lender-arc-enforcement-advisory
 - 2027-01-09: Serving SARFAESI notices: records a lender should keep | proof of service sarfaesi notice | secured-creditor-proof-of-service | /lender-arc-enforcement-advisory
+- 2027-01-10: Recovery certificate under the RDB Act: what happens next | rdb act recovery certificate | rdb-act-recovery-certificate | /sarfaesi-and-rdb-act-recovery-routes
