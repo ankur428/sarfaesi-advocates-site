@@ -13,7 +13,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ## Backlog
 
 ### Notices (practice page: /section-13-2-notice-reply)
-- Replying to a Section 13(2) notice sent to a company | sarfaesi notice to company | section-13-2-notice-company-reply | /section-13-2-notice-reply
 - Can a bank withdraw and reissue a Section 13(2) notice | reissue sarfaesi notice | section-13-2-notice-withdrawn-reissued | /section-13-2-notice-reply
 - How the sixty days in a SARFAESI notice are counted | sarfaesi 60 days notice period | section-13-2-notice-sixty-days-counting | /section-13-2-notice-reply
 
@@ -134,3 +133,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2027-01-08: Replying to a borrower's objection under Section 13(3A) | bank reply to section 13(3a) objection | secured-creditor-reply-to-objection | /lender-arc-enforcement-advisory
 - 2027-01-09: Serving SARFAESI notices: records a lender should keep | proof of service sarfaesi notice | secured-creditor-proof-of-service | /lender-arc-enforcement-advisory
 - 2027-01-10: Recovery certificate under the RDB Act: what happens next | rdb act recovery certificate | rdb-act-recovery-certificate | /sarfaesi-and-rdb-act-recovery-routes
+- 2027-01-11: Replying to a Section 13(2) notice sent to a company | sarfaesi notice to company | section-13-2-notice-company-reply | /section-13-2-notice-reply
