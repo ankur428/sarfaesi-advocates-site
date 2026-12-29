@@ -15,7 +15,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### Notices (practice page: /section-13-2-notice-reply)
 
 ### Section 17 applications (/section-17-drt-application)
-- Restoration of possession by the DRT under Section 17 | restore possession drt | section-17-restoration-of-possession | /section-17-drt-application
 
 ### Section 18 appeals (/section-18-drat-appeal)
 - What the DRAT can decide in a Section 18 appeal | drat appeal powers | section-18-drat-powers | /section-18-drat-appeal
@@ -134,3 +133,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2027-01-12: Can a bank withdraw and reissue a Section 13(2) notice | reissue sarfaesi notice | section-13-2-notice-withdrawn-reissued | /section-13-2-notice-reply
 - 2027-01-13: How the sixty days in a SARFAESI notice are counted | sarfaesi 60 days notice period | section-13-2-notice-sixty-days-counting | /section-13-2-notice-reply
 - 2027-01-14: What happens at the first hearing of a Section 17 application | section 17 first hearing drt | section-17-first-hearing | /section-17-drt-application
+- 2027-01-15: Restoration of possession by the DRT under Section 17 | restore possession drt | section-17-restoration-of-possession | /section-17-drt-application
