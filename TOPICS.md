@@ -17,7 +17,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### Section 17 applications (/section-17-drt-application)
 
 ### Section 18 appeals (/section-18-drat-appeal)
-- Interim stay in a DRAT appeal under Section 18 | drat appeal stay | section-18-interim-stay | /section-18-drat-appeal
 
 ### Possession (/section-14-possession-order)
 - Advocate commissioner in a Section 14 possession | advocate commissioner sarfaesi possession | section-14-advocate-commissioner | /section-14-possession-order
@@ -134,3 +133,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2027-01-14: What happens at the first hearing of a Section 17 application | section 17 first hearing drt | section-17-first-hearing | /section-17-drt-application
 - 2027-01-15: Restoration of possession by the DRT under Section 17 | restore possession drt | section-17-restoration-of-possession | /section-17-drt-application
 - 2027-01-16: What the DRAT can decide in a Section 18 appeal | drat appeal powers | section-18-drat-powers | /section-18-drat-appeal
+- 2027-01-17: Interim stay in a DRAT appeal under Section 18 | drat appeal stay | section-18-interim-stay | /section-18-drat-appeal
