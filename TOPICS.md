@@ -19,7 +19,6 @@ How to use this file (see CLAUDE.md for the full rules):
 ### Section 18 appeals (/section-18-drat-appeal)
 
 ### Possession (/section-14-possession-order)
-- How long the magistrate takes to decide a Section 14 application | section 14 order time limit | section-14-order-time-limit | /section-14-possession-order
 
 ### Auctions (/sarfaesi-auction-disputes)
 - Taking a loan to buy a bank auction property | loan to buy bank auction property | auction-purchase-financing | /sarfaesi-auction-disputes
@@ -134,3 +133,4 @@ Other topics already published (see `posts/`): the Mardia, Mathew Varghese, Tran
 - 2027-01-16: What the DRAT can decide in a Section 18 appeal | drat appeal powers | section-18-drat-powers | /section-18-drat-appeal
 - 2027-01-17: Interim stay in a DRAT appeal under Section 18 | drat appeal stay | section-18-interim-stay | /section-18-drat-appeal
 - 2027-01-18: Advocate commissioner in a Section 14 possession | advocate commissioner sarfaesi possession | section-14-advocate-commissioner | /section-14-possession-order
+- 2027-01-19: How long the magistrate takes to decide a Section 14 application | section 14 order time limit | section-14-order-time-limit | /section-14-possession-order
